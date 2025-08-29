@@ -1,0 +1,2 @@
+# KIZINGITI-HURU-NJIA-YA-HEKIMA.
+*Kizingiti Huru* is an interactive African-themed game that builds critical thinking and digital literacy in youths to resist extremist recruitment and choose freedom.
